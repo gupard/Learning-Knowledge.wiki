@@ -1,0 +1,1 @@
+# Difference between View and Materialized View
